@@ -1,0 +1,8 @@
+#For making robust HTTP requests to the TATA AIG API
+requests==2.31.0
+
+#The official Python driver for MongoDB, used by the consumer to store data
+pymongo==4.7.2
+
+#Pure Python client for Apache Kafka, used for the messaging pipeline
+kafka-python==2.0.2

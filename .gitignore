@@ -1,0 +1,23 @@
+# Python virtual environments
+venv/
+*.env
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and editor configuration files
+.idea/
+.vscode/
+*.swp
+
+# Log files - these are generated at runtime
+logs/
+*.log
+
+# Operating System specific files
+.DS_Store
+Thumbs.db
